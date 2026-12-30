@@ -1,0 +1,9 @@
+/*
+  Localizable.strings
+  LockApps
+*/
+
+"OPEN_CAMERA" = "打开相机";
+"EMPTY_NOTICE" = "您还没添加任何应用软件，请到设置页面添加您最喜欢的应用软件。";
+"SETTINGS_BUTTON" = "打开设置";
+"UNINSTALLED" = "已卸载";

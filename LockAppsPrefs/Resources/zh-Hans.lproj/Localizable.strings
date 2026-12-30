@@ -1,0 +1,13 @@
+/*
+  Localizable.strings
+  LockAppsPrefs
+*/
+
+"APPS" = "应用";
+"APPS_DESC" = "选择应用及其排列方式。";
+"CHOOSE_APPS" = "收藏的应用";
+"CHOOSE_APPS_FOOTER" = "要在锁定屏幕上显示的应用。";
+"APPS_PER_ROW" = "每行应用数量";
+"APPS_PER_ROW_FOOTER" = "横屏时每行数量加倍。";
+"VERTICAL_OFFSET" = "垂直偏移";
+"VERTICAL_OFFSET_FOOTER" = "应用上方的间距。";

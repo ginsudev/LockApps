@@ -1,0 +1,13 @@
+/*
+  Localizable.strings
+  LockAppsPrefs
+*/
+
+"APPS" = "Apps";
+"APPS_DESC" = "Choose your apps and how they're arranged.";
+"CHOOSE_APPS" = "Favourite apps";
+"CHOOSE_APPS_FOOTER" = "The apps to show on the lock screen.";
+"APPS_PER_ROW" = "Apps per row";
+"APPS_PER_ROW_FOOTER" = "Landscape fits twice as many.";
+"VERTICAL_OFFSET" = "Vertical offset";
+"VERTICAL_OFFSET_FOOTER" = "The space above the apps.";

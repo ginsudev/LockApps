@@ -1,0 +1,9 @@
+/*
+  Localizable.strings
+  LockApps
+*/
+
+"OPEN_CAMERA" = "Open Camera";
+"EMPTY_NOTICE" = "You have not yet added any apps. Please navigate to the settings page to add your favourite apps.";
+"SETTINGS_BUTTON" = "Open Settings";
+"UNINSTALLED" = "Uninstalled";

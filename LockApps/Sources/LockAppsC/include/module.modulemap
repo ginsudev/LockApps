@@ -1,0 +1,4 @@
+module LockAppsC {
+    umbrella "."
+    export *
+}

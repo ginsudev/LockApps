@@ -1,0 +1,4 @@
+module LockAppsPrefsC {
+    umbrella "."
+    export *
+}

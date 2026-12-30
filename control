@@ -1,0 +1,9 @@
+Package: com.ginsu.lockapps
+Name: LockApps
+Version: 2.0.0
+Architecture: iphoneos-arm
+Description: Your favourite apps, one swipe away on the lock screen.
+Maintainer: Ginsu
+Author: Ginsu
+Section: Tweaks
+Depends: firmware (>= 15.0), preferenceloader, com.ginsu.comet (>= 2.0.1), com.ginsu.gscore (>= 2.0.4)
