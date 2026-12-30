@@ -53,10 +53,16 @@ NS_ASSUME_NONNULL_BEGIN
 @property (nonatomic, readonly, copy) NSString *pageRole;
 @end
 
+/// What the lock screen allows while a page is showing.
+@interface CSBehavior : NSObject
+- (void)addRestrictedCapabilities:(NSUInteger)capabilities;
+@end
+
 /// A page that you can swipe to on the lock screen.
 @interface CSPageViewController : UIViewController <CSPageViewControllerProtocol>
 @property (nonatomic, weak, nullable) CSCoverSheetViewController *coverSheetViewController;
 - (void)aggregateAppearance:(CSAppearance *)appearance;
+- (void)aggregateBehavior:(CSBehavior *)behavior;
 - (void)willTransitionToVisible:(BOOL)isVisible NS_SWIFT_NAME(willTransition(toVisible:));
 - (void)didTransitionToVisible:(BOOL)isVisible NS_SWIFT_NAME(didTransition(toVisible:));
 @end

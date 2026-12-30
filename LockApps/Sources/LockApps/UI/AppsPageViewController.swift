@@ -14,6 +14,11 @@ final class AppsPageViewController: CSPageViewController {
 
     /// The same as the camera page uses.
     private static let componentPriority = 10
+    /// Today View's restricted capability, whose value changed in iOS 17.
+    private static var todayView: UInt {
+        if #available(iOS 17.0, *) { return 0x40 }
+        return 0x20
+    }
 
     private let gridView = AppsGridView()
     private let emptyNoticeView = EmptyNoticeView()
@@ -70,6 +75,12 @@ final class AppsPageViewController: CSPageViewController {
         super.didTransition(toVisible: isVisible)
         guard !isVisible else { return }
         gridView.scrollToTop()
+    }
+
+    override func aggregateBehavior(_ behavior: CSBehavior) {
+        super.aggregateBehavior(behavior)
+        // Otherwise swiping right opens Today View instead of the main page. The camera page does the same.
+        behavior.addRestrictedCapabilities(Self.todayView)
     }
 
     override func aggregateAppearance(_ appearance: CSAppearance) {
