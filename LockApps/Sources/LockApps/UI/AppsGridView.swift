@@ -98,14 +98,8 @@ extension AppsGridView: UICollectionViewDataSource {
 // MARK: - UICollectionViewDelegate
 
 extension AppsGridView: UICollectionViewDelegate {
-    func collectionView(_ collectionView: UICollectionView, shouldHighlightItemAt indexPath: IndexPath) -> Bool {
-        app(at: indexPath).isInstalled
-    }
-
     func collectionView(_ collectionView: UICollectionView, didSelectItemAt indexPath: IndexPath) {
         collectionView.deselectItem(at: indexPath, animated: false)
-        let app = self.app(at: indexPath)
-        guard app.isInstalled else { return }
-        OpenAppUseCase()(app.identifier)
+        OpenAppUseCase()(app(at: indexPath).identifier)
     }
 }
