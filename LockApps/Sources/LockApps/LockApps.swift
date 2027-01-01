@@ -17,9 +17,19 @@ public final class LockAppsTweak: NSObject {
 
         PageHooks.activate()
         if #available(iOS 18.0, *) {
-            QuickActionHooks.activate()
+            observeOpenAction()
         } else {
             QuickActionButtonHooks.activate()
+        }
+    }
+
+    /// From iOS 18, the button is LockAppsAction's, which the user adds themselves. It's a separate bundle that
+    /// can't call into the tweak, so it posts this instead.
+    private static func observeOpenAction() {
+        NotificationCenter.default.addObserver(
+            forName: Notification.Name("com.ginsu.lockapps.open"), object: nil, queue: .main
+        ) { _ in
+            OpenAppsPageUseCase()()
         }
     }
 }

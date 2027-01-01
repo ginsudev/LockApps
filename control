@@ -6,4 +6,4 @@ Description: Your favourite apps, one swipe away on the lock screen.
 Maintainer: Ginsu
 Author: Ginsu
 Section: Tweaks
-Depends: firmware (>= 15.0), preferenceloader, com.ginsu.comet (>= 2.0.1), com.ginsu.gscore (>= 2.0.4)
+Depends: firmware (>= 15.0), preferenceloader, com.ginsu.comet (>= 2.0.1), com.ginsu.gscore (>= 2.0.4), com.ginsu.actionsupport (>= 1.0) | firmware (<< 18.0)

@@ -7,10 +7,6 @@
 
 NS_ASSUME_NONNULL_BEGIN
 
-/// For classes that some versions of iOS don't have. Linking to one normally would stop the tweak loading there.
-/// Only use them behind an `#available` check.
-#define LA_WEAK_CLASS __attribute__((weak_import))
-
 #pragma mark - Applications
 
 @interface SBApplication : NSObject
@@ -89,25 +85,6 @@ NS_ASSUME_NONNULL_BEGIN
 /// The flashlight or camera button, before iOS 18.
 @interface CSQuickActionsButton : UIControl
 @property (nonatomic, readonly) NSInteger type;
-@end
-
-/// What a quick action button shows and does, from iOS 18.
-LA_WEAK_CLASS API_AVAILABLE(ios(18.0)) @interface CSQuickAction : NSObject
-@property (nonatomic, weak, nullable) id delegate;
-@property (nonatomic, readonly, nullable) NSString *symbolName;
-@property (nonatomic, readonly, nullable) NSString *selectedSymbolName;
-@property (nonatomic, readonly, nullable) NSString *actionIdentifier;
-@property (nonatomic, readonly, nullable) NSString *statisticsIdentifier;
-@property (nonatomic, readonly, nullable) NSString *accessibilityIdentifier;
-- (void)fireAction NS_SWIFT_NAME(fireAction());
-@end
-
-/// The camera button that iOS puts there by default.
-LA_WEAK_CLASS API_AVAILABLE(ios(18.0)) @interface CSCameraQuickAction : CSQuickAction
-@end
-
-/// The Camera control, if the user chose it themselves.
-LA_WEAK_CLASS API_AVAILABLE(ios(18.0)) @interface CSCameraSystemQuickAction : CSQuickAction
 @end
 
 NS_ASSUME_NONNULL_END
