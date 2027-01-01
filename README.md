@@ -11,7 +11,7 @@ Your favourite apps, one swipe away on the lock screen, for iOS 15 and later.
 ## Features
 
 - **Swipe left for your apps.** They open straight from the lock screen, after your passcode if you have one.
-- **Camera button.** It becomes a grid icon that opens your apps. From iOS 18, only the camera button changes, on either side. Other controls you've chosen stay as they are.
+- **A button for your apps.** On iOS 15 to 17, the camera button becomes a grid icon that opens them. From iOS 18, add the LockApps button to the lock screen, Control Center or the Action Button.
 - **The camera is still there.** Tap Open Camera, or swipe left once more. It doesn't start until you do.
 - **Layout.** Choose the number of apps in each row and how far down the grid starts.
 
@@ -22,6 +22,7 @@ Settings from version 1 are kept.
 - [Comet](https://github.com/ginsudev/Comet) 2.0.1 or later
 - GSCore 2.0.4 or later
 - PreferenceLoader
+- [ActionSupport](https://github.com/ginsudev/ActionSupport) 1.0 or later, from iOS 18
 
 ## Building
 
