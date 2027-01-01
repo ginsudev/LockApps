@@ -77,6 +77,25 @@ NS_ASSUME_NONNULL_BEGIN
 + (nullable instancetype)sharedInstance;
 @end
 
+/// Pulls the lock screen down over whatever is on screen, as Notification Center.
+@interface SBCoverSheetPresentationManager : NSObject
+/// The first is from iOS 27 and the second is earlier. Check which one there is before calling it.
++ (nullable instancetype)sharedInstanceForMainDisplay NS_SWIFT_NAME(mainDisplayInstance());
++ (nullable instancetype)sharedInstance;
+- (BOOL)isPresented;
+- (void)setCoverSheetPresented:(BOOL)isPresented animated:(BOOL)isAnimated withCompletion:(nullable void (^)(void))completion NS_SWIFT_DISABLE_ASYNC;
+@end
+
+@interface SBControlCenterController : NSObject
+- (BOOL)isPresented;
+- (void)dismissAnimated:(BOOL)isAnimated;
+@end
+
+/// SpringBoard's window scenes each have their own Control Center. Check that the scene has this before calling it.
+@interface UIWindowScene (LockApps)
+- (nullable SBControlCenterController *)controlCenterController;
+@end
+
 #pragma mark - Quick actions
 
 @interface CSQuickActionsViewController : UIViewController
